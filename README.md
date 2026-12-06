@@ -21,23 +21,32 @@
 
 ### 💻 Frontend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind" />
 </p>
 
 ### ⚙️ Backend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
+</p>
+
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb" />
 </p>
 
 ### 🧠 Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,python" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python" />
 </p>
 
-### 🧰 Tools & Technologies
+### 🧰 Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
+
+### 🔐 Concepts & Technologies
+`REST APIs` `Authentication` `Authorization` `JWT / OAuth` `Middleware Architecture` `Responsive Design`
+
 
 ---
 
